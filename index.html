@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIVECASH Microcrédito - Pequenos valores, grandes conquistas.</title>
+    <meta name="description" content="A GIVECASH Microcrédito, E.I. oferece soluções de crédito rápidas, seguras e acessíveis para particulares, comerciantes e pequenos empresários.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="./GIVECASH_logo-removebg-preview.png" alt="Givecash Logo" class="logo-img">
+            </a>
+            <div class="nav-links">
+                <a href="#inicio">HOME</a>
+                <a href="#sobre">SOBRE NÓS</a>
+                <a href="#servicos">SERVIÇOS <i class="ph-fill ph-caret-down"></i></a>
+                <a href="#contactos">CONTACTOS</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#simulador" class="btn btn-outline-gold">Simular Crédito</a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#inicio">HOME</a>
+            <a href="#sobre">SOBRE NÓS</a>
+            <a href="#servicos">SERVIÇOS</a>
+            <a href="#simulador">SIMULADOR</a>
+            <a href="#contactos">CONTACTOS</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="inicio">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="animate-hidden animate-slide-left">Pequenos valores,<br><span class="text-gradient-gold">grandes conquistas.</span></h1>
+                <p class="animate-hidden animate-slide-left delay-100">A GIVECASH Microcrédito, E.I. é uma instituição financeira dedicada a oferecer soluções de crédito rápidas, seguras e acessíveis para particulares, comerciantes e pequenos empresários.</p>
+                <a href="#simulador" class="btn btn-gold btn-lg animate-hidden animate-slide-left delay-200">Simule Seu Crédito</a>
+            </div>
+            <div class="hero-image">
+                <!-- Mockup de Celular -->
+                <div class="phone-mockup animate-hidden animate-fade-up delay-100">
+                    <div class="phone-notch"></div>
+                    <div class="phone-status-bar">
+                        <span>12:00</span>
+                        <div class="phone-icons">
+                            <i class="ph-fill ph-cell-signal-full"></i>
+                            <i class="ph-fill ph-wifi-high"></i>
+                            <i class="ph-fill ph-battery-full"></i>
+                        </div>
+                    </div>
+                    <div class="phone-content">
+                        <h3>Simulação<br>Rápida</h3>
+                        
+                        <div class="form-group">
+                            <label>Montante (MZN)</label>
+                            <input type="number" id="sim-mini-amount" value="50000" min="5000" max="500000" step="1000">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Prazo (Mês)</label>
+                            <input type="number" id="sim-mini-months" value="12" min="1" max="36">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Perfil</label>
+                            <select id="sim-mini-type">
+                                <option value="pessoal">Pessoal (20%)</option>
+                                <option value="empresa">Empresas (25%)</option>
+                            </select>
+                        </div>
+
+                        <div class="sim-result-box">
+                            <div class="result-highlight">
+                                <span>TOTAL A PAGAR</span>
+                                <h2 id="sim-mini-result-value">60.000,00 Mt</h2>
+                            </div>
+                        </div>
+
+                        <button id="sim-mini-btn" class="btn btn-gold btn-full sim-submit">SOLICITAR NO WHATSAPP</button>
+                    </div>
+                </div>
+                
+                <!-- Floating elements (money/wallet) -->
+                <div class="floating-element float-wallet animate-hidden animate-fade-in delay-300">
+                    <i class="ph-fill ph-wallet"></i>
+                </div>
+                <div class="floating-element float-money animate-hidden animate-fade-in delay-300">
+                    <i class="ph-fill ph-money"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Parceiros Section -->
+    <section class="partners animate-hidden animate-fade-in">
+        <div class="partners-track">
+            <!-- Repetindo as logos para o efeito infinito -->
+            <img src="./logos 1.png" alt="Parceiro 1">
+            <img src="./logos-02.png" alt="Parceiro 2">
+            <img src="./logos-03.png" alt="Parceiro 3">
+            <img src="./logos-04.png" alt="Parceiro 4">
+            
+            <img src="./logos 1.png" alt="Parceiro 1">
+            <img src="./logos-02.png" alt="Parceiro 2">
+            <img src="./logos-03.png" alt="Parceiro 3">
+            <img src="./logos-04.png" alt="Parceiro 4">
+            
+            <img src="./logos 1.png" alt="Parceiro 1">
+            <img src="./logos-02.png" alt="Parceiro 2">
+            <img src="./logos-03.png" alt="Parceiro 3">
+            <img src="./logos-04.png" alt="Parceiro 4">
+        </div>
+    </section>
+
+    <!-- Sobre Nós Section -->
+    <section class="sobre" id="sobre">
+        <div class="container sobre-container">
+            <div class="sobre-image animate-hidden animate-slide-left">
+                <div class="sobre-img-wrapper">
+                    <!-- Imagem real com acentos em dourado -->
+                    <div class="gold-accent top-right"></div>
+                    <img src="./ABOUT.png" alt="Sobre a Givecash" class="about-img">
+                    <div class="gold-accent bottom-left"></div>
+                </div>
+            </div>
+            <div class="sobre-content animate-hidden animate-slide-right">
+                <span class="section-subtitle">Sobre Nós</span>
+                <h2>A GIVECASH Microcrédito, E.I.</h2>
+                <p>É uma instituição financeira dedicada a oferecer soluções de crédito rápidas, seguras e acessíveis para particulares, comerciantes e pequenos empresários.</p>
+                <p>O nosso compromisso é promover o crescimento económico e apoiar a concretização de projetos pessoais e empresariais através de um serviço transparente, eficiente e profissional.</p>
+                <p><strong>O parceiro certo para o seu crescimento financeiro.</strong></p>
+                <a href="#contactos" class="btn btn-gold mt-24">Fale Connosco</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <div class="section-header text-center animate-hidden animate-fade-up">
+                <span class="section-subtitle">Serviços</span>
+                <h2>Crédito que Transforma Vidas e Negócios</h2>
+                <p>Oferecemos financiamentos de 5.000 MZN a 500.000 MZN, com taxas competitivas adaptadas às necessidades dos nossos clientes.</p>
+            </div>
+            
+            <div class="cards-grid">
+                <!-- Cartão 1 -->
+                <div class="service-card light-card animate-hidden animate-fade-up delay-100">
+                    <h3>Crédito Pessoal</h3>
+                    <p>Ideal para cobrir despesas pessoais ou resolver imprevistos. Com taxas de juro de 20% e condições justas.</p>
+                    <a href="#simulador" class="btn btn-outline-dark">Ver Mais</a>
+                </div>
+                
+                <!-- Cartão 2 (Destaque Escuro) -->
+                <div class="service-card dark-card animate-hidden animate-fade-up delay-200">
+                    <h3>Crédito a Empresas e Comerciantes</h3>
+                    <p>Desenvolvido para impulsionar o crescimento do seu negócio com taxas de 25%. A GIVECASH é o parceiro certo para o seu crescimento financeiro.</p>
+                    <a href="#simulador" class="btn btn-gold">Ver Mais</a>
+                </div>
+                
+                <!-- Cartão 3 -->
+                <div class="service-card light-card animate-hidden animate-fade-up delay-300">
+                    <h3>Condições Flexíveis</h3>
+                    <p>Disponibilizamos modalidades de pagamento diárias, semanais, mensais e trimestrais para melhor se adequar ao seu fluxo de caixa.</p>
+                    <a href="#simulador" class="btn btn-outline-dark">Ver Mais</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simulador Completo (Section Escura Dourada) -->
+    <section class="simulator-section" id="simulador">
+        <div class="container simulator-container">
+            <div class="simulator-text animate-hidden animate-slide-left">
+                <span class="section-subtitle" style="color: var(--dark-bg); background: var(--gold); padding: 4px 12px; border-radius: 4px; display: inline-block;">Simulador Completo</span>
+                <h2 style="color: var(--gold);">Simule seu crédito e escolha as melhores condições</h2>
+                <p>Use nosso simulador detalhado para descobrir o valor das parcelas diárias, semanais, mensais ou trimestrais.</p>
+                <ul class="benefits-list">
+                    <li><i class="ph-fill ph-check-circle" style="color: var(--gold);"></i> De 5.000 a 500.000 MZN</li>
+                    <li><i class="ph-fill ph-check-circle" style="color: var(--gold);"></i> Pagamentos Diários, Semanais, Mensais ou Trimestrais</li>
+                    <li><i class="ph-fill ph-check-circle" style="color: var(--gold);"></i> Análise rápida e sem burocracia</li>
+                </ul>
+            </div>
+            <div class="simulator-card glass-panel animate-hidden animate-slide-right delay-100">
+                <div class="simulator-header flex-between">
+                    <h3 style="color: var(--gold);">Calculadora</h3>
+                    <div class="toggle-container">
+                        <input type="checkbox" id="client-type-toggle" class="toggle-checkbox">
+                        <label for="client-type-toggle" class="toggle-label">
+                            <span class="toggle-text-personal">Pessoal (20%)</span>
+                            <span class="toggle-text-business">Empresa (25%)</span>
+                            <span class="toggle-ball"></span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="flex-between">
+                        <span>Valor do Crédito (MZN)</span>
+                        <span id="amount-display" class="value-highlight">50.000 Mt</span>
+                    </label>
+                    <input type="range" id="amount-slider" min="5000" max="500000" step="5000" value="50000" class="custom-slider">
+                    <div class="range-labels">
+                        <span>5.000 Mt</span>
+                        <span>500.000 Mt</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="flex-between">
+                        <span>Prazo (Meses)</span>
+                        <span id="months-display" class="value-highlight">12 meses</span>
+                    </label>
+                    <input type="range" id="months-slider" min="1" max="36" step="1" value="12" class="custom-slider">
+                    <div class="range-labels">
+                        <span>1 mês</span>
+                        <span>36 meses</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Frequência de Pagamento</label>
+                    <div class="custom-select-wrapper">
+                        <select id="frequency-select" class="custom-select">
+                            <option value="mensal">Mensal</option>
+                            <option value="diaria">Diária</option>
+                            <option value="semanal">Semanal</option>
+                            <option value="trimestral">Trimestral</option>
+                        </select>
+                        <i class="ph ph-caret-down select-icon"></i>
+                    </div>
+                </div>
+
+                <div class="simulator-result">
+                    <div class="result-row">
+                        <span>Parcela (<span id="installment-frequency-label">Mensal</span>)*</span>
+                        <h4 id="installment-display" style="color: var(--gold);">5.000,00 Mt</h4>
+                    </div>
+                    <div class="result-row total">
+                        <span>Total a pagar</span>
+                        <span id="total-display">60.000,00 Mt</span>
+                    </div>
+                </div>
+
+                <button id="sim-full-btn" class="btn btn-gold btn-full">SOLICITAR NO WHATSAPP</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Taxas e Requisitos Section (Yellow Background) -->
+    <section class="informacoes-section">
+        <div class="container">
+            <div class="info-header text-center animate-hidden animate-fade-up">
+                <h2>Serviço transparente, eficiente e profissional</h2>
+            </div>
+            
+            <div class="tabs-container animate-hidden animate-fade-up delay-100">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="taxas">
+                        <i class="ph ph-percent"></i> Taxas de Juros
+                    </button>
+                    <button class="tab-btn" data-tab="requisitos">
+                        <i class="ph ph-file-text"></i> Requisitos Gerais
+                    </button>
+                    <button class="tab-btn" data-tab="termos">
+                        <i class="ph ph-scroll"></i> Pagamentos
+                    </button>
+                </div>
+                
+                <div class="tabs-content">
+                    <!-- Conteúdo: Taxas -->
+                    <div class="tab-pane active" id="tab-taxas">
+                        <div class="pane-content dark-pane">
+                            <h4>Crédito Pessoal (Particulares)</h4>
+                            <ul>
+                                <li>Taxa: 20%</li>
+                                <li>Prazos e modalidades flexíveis</li>
+                            </ul>
+                            
+                            <h4 class="mt-24">Crédito a Empresas e Comerciantes</h4>
+                            <ul>
+                                <li>Taxa: 25%</li>
+                                <li>Prazos e modalidades flexíveis</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Conteúdo: Requisitos -->
+                    <div class="tab-pane" id="tab-requisitos">
+                        <div class="pane-content dark-pane">
+                            <h4>Requisitos Básicos</h4>
+                            <ul>
+                                <li>Para particulares: Documento de identificação, comprovante de residência e renda.</li>
+                                <li>Para empresas: Documentos da empresa, NUIT e documentos dos sócios.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Conteúdo: Termos -->
+                    <div class="tab-pane" id="tab-termos">
+                        <div class="pane-content dark-pane">
+                            <h4>Modalidades de Pagamento</h4>
+                            <p>As nossas modalidades de pagamento são adaptadas às necessidades dos nossos clientes:</p>
+                            <ul>
+                                <li>Diária</li>
+                                <li>Semanal</li>
+                                <li>Mensal</li>
+                                <li>Trimestral</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nova Seção de Contato -->
+    <section class="contact-section" id="contactos">
+        <div class="container contact-grid">
+            
+            <div class="contact-info-area animate-hidden animate-slide-left">
+                <span class="section-subtitle">Contactos</span>
+                <h2>Entre em Contato<br>Connosco!</h2>
+                
+                <div class="contact-item">
+                    <i class="ph-fill ph-phone" style="color: var(--gold);"></i>
+                    <div>
+                        <h4>Número de telefone do escritório</h4>
+                        <p>+258 84 654 2510 / +258 86 654 2510</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="ph-fill ph-envelope" style="color: var(--gold);"></i>
+                    <div>
+                        <h4>E-mail do escritório</h4>
+                        <p>geral@givecash.com</p>
+                    </div>
+                </div>
+                
+                <div class="map-wrapper mt-24">
+                    <!-- Iframe do Google Maps para Quelimane -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62058.46083547466!2d36.85215037947169!3d-17.876793541334994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18e00185e783a3af%3A0xe744e8ec535f29f0!2sQuelimane%2C%20Mo%C3%A7ambique!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" width="100%" height="250" style="border:0; border-radius: 8px; filter: grayscale(50%);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            
+            <div class="contact-form-area animate-hidden animate-slide-right delay-100">
+                <form id="wa-contact-form" class="contact-form">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Nome</label>
+                            <input type="text" id="c-nome" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Apelido</label>
+                            <input type="text" id="c-apelido" required>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>Melhor Número de Telefone *</label>
+                        <input type="tel" id="c-telefone" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>Endereço de Email *</label>
+                        <input type="email" id="c-email" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>Mensagem</label>
+                        <textarea id="c-mensagem" rows="4" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-gold btn-full mt-16">Enviar para WhatsApp</button>
+                </form>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer Escuro -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand animate-hidden animate-fade-up">
+                <img src="./GIVECASH_logo-removebg-preview.png" alt="Givecash Logo" class="footer-logo">
+                <p>Pequenos valores, grandes conquistas.<br>O parceiro certo para o seu crescimento financeiro.</p>
+                <div class="social-links mt-24">
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="https://wa.me/258846542510"><i class="ph ph-whatsapp-logo"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-contact animate-hidden animate-fade-up delay-100">
+                <h3>Contactos</h3>
+                <ul>
+                    <li>
+                        <i class="ph-fill ph-map-pin"></i>
+                        <span>Av. Eduardo Mondlane, Quelimane</span>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-phone"></i>
+                        <span>+258 84 654 2510<br>+258 86 654 2510</span>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-whatsapp-logo"></i>
+                        <span>WhatsApp: +258 84 654 2510</span>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-envelope"></i>
+                        <span>geral@givecash.com<br>info@givecash.com</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="footer-links animate-hidden animate-fade-up delay-200">
+                <h3>Links Úteis</h3>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#simulador">Simulador</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>Copyright © 2026 GIVECASH Microcrédito, E.I. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/258846542510" target="_blank" class="floating-whatsapp" id="floating-wa">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
